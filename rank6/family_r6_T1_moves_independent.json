@@ -1,0 +1,20 @@
+{
+ "r": 6,
+ "T": 1,
+ "classes_in_list": 2543476,
+ "moves": 2543476,
+ "verified": 2543476,
+ "different": 0,
+ "different_examples": [],
+ "failed_blocks": 0,
+ "by_kind": {
+  "t1_A": 1215,
+  "t1_T": 2462982,
+  "t2_A": 4,
+  "t2_T": 74734,
+  "t3_T": 4268,
+  "t4_T": 272,
+  "t5_T": 1
+ },
+ "seconds": 606.6
+}

@@ -1,0 +1,1 @@
+{"r": 1, "mask": 1, "d": 1, "D": [1], "rows": [0], "m": 0, "S_base": 0, "S_t": 0, "S_complete": true, "W": [], "S_bound": 0, "bases_tried": 0, "circuit_cnot": 0, "status": "certified", "circuit": {"h": [0], "cx": []}, "orbit": 1, "seconds": 8.28}

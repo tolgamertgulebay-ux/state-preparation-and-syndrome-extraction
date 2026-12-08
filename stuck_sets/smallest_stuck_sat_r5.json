@@ -1,0 +1,16 @@
+{
+ "r": 5,
+ "d": 18,
+ "result": "UNSAT",
+ "hits": 0,
+ "models": 1,
+ "dependency_cuts": 0,
+ "bad_models": 0,
+ "clauses": 4356,
+ "variables": 1164,
+ "plane_constraints": 154,
+ "symmetry": true,
+ "strong": false,
+ "coset": false,
+ "seconds": 0.2
+}

@@ -1,0 +1,128 @@
+{
+ "benchmark_codes": 1000000,
+ "rmin": 1,
+ "rmax": 6,
+ "codes": 308558,
+ "verified": 308558,
+ "failed": 0,
+ "totals": {
+  "codes": 308558,
+  "sum_optimum": 5920031,
+  "sum_reference": 6006572,
+  "reference_optimal": 265119,
+  "reference_above": 43439,
+  "reference_cnots_above": 86541,
+  "reference_below_optimum": 0
+ },
+ "by_t_min": {
+  "0": 247947,
+  "1": 26741,
+  "2": 16170,
+  "3": 12709,
+  "4": 4986,
+  "5": 5
+ },
+ "by_rank": {
+  "1": {
+   "codes": 34401,
+   "sum_optimum": 252430,
+   "sum_reference": 252430,
+   "reference_optimal": 34401,
+   "reference_above": 0,
+   "reference_cnots_above": 0,
+   "reference_below_optimum": 0
+  },
+  "2": {
+   "codes": 43191,
+   "sum_optimum": 463725,
+   "sum_reference": 463725,
+   "reference_optimal": 43191,
+   "reference_above": 0,
+   "reference_cnots_above": 0,
+   "reference_below_optimum": 0
+  },
+  "3": {
+   "codes": 56516,
+   "sum_optimum": 903383,
+   "sum_reference": 903383,
+   "reference_optimal": 56516,
+   "reference_above": 0,
+   "reference_cnots_above": 0,
+   "reference_below_optimum": 0
+  },
+  "4": {
+   "codes": 59979,
+   "sum_optimum": 1184734,
+   "sum_reference": 1187463,
+   "reference_optimal": 57412,
+   "reference_above": 2567,
+   "reference_cnots_above": 2729,
+   "reference_below_optimum": 0
+  },
+  "5": {
+   "codes": 56729,
+   "sum_optimum": 1392953,
+   "sum_reference": 1414602,
+   "reference_optimal": 41682,
+   "reference_above": 15047,
+   "reference_cnots_above": 21649,
+   "reference_below_optimum": 0
+  },
+  "6": {
+   "codes": 57742,
+   "sum_optimum": 1722806,
+   "sum_reference": 1784969,
+   "reference_optimal": 31917,
+   "reference_above": 25825,
+   "reference_cnots_above": 62163,
+   "reference_below_optimum": 0
+  }
+ },
+ "by_family": {
+  "circulant": {
+   "codes": 26909,
+   "sum_optimum": 808600,
+   "sum_reference": 816990,
+   "reference_optimal": 23060,
+   "reference_above": 3849,
+   "reference_cnots_above": 8390,
+   "reference_below_optimum": 0
+  },
+  "col_weight": {
+   "codes": 62790,
+   "sum_optimum": 1078208,
+   "sum_reference": 1100442,
+   "reference_optimal": 52625,
+   "reference_above": 10165,
+   "reference_cnots_above": 22234,
+   "reference_below_optimum": 0
+  },
+  "dense": {
+   "codes": 78824,
+   "sum_optimum": 1869178,
+   "sum_reference": 1895495,
+   "reference_optimal": 63484,
+   "reference_above": 15340,
+   "reference_cnots_above": 26317,
+   "reference_below_optimum": 0
+  },
+  "row_weight": {
+   "codes": 63627,
+   "sum_optimum": 1175124,
+   "sum_reference": 1202041,
+   "reference_optimal": 51910,
+   "reference_above": 11717,
+   "reference_cnots_above": 26917,
+   "reference_below_optimum": 0
+  },
+  "sparse": {
+   "codes": 76408,
+   "sum_optimum": 988921,
+   "sum_reference": 991604,
+   "reference_optimal": 74040,
+   "reference_above": 2368,
+   "reference_cnots_above": 2683,
+   "reference_below_optimum": 0
+  }
+ }
+}

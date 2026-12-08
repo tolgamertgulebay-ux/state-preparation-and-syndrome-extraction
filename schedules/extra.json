@@ -1,0 +1,975 @@
+{
+ "logical_cnot": [
+  {
+   "code": "[[144,12,12]]",
+   "noise": "SI1000",
+   "p": 0.004,
+   "rounds_before": 3,
+   "rounds_after": 3,
+   "gates": 1,
+   "rounds_between": null,
+   "interblock_gate_error_factor": 1.0,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     189,
+     4000
+    ],
+    "Bravyi-III": [
+     312,
+     4000
+    ],
+    "Proxima-7": [
+     349,
+     4000
+    ],
+    "CGP-a-III": [
+     336,
+     4000
+    ]
+   }
+  },
+  {
+   "code": "[[72,12,6]]",
+   "noise": "SI1000",
+   "p": 0.003,
+   "rounds_before": 1,
+   "rounds_after": 1,
+   "gates": 1,
+   "rounds_between": 1,
+   "interblock_gate_error_factor": 1.0,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     112,
+     8000
+    ],
+    "Bravyi-III": [
+     125,
+     8000
+    ]
+   }
+  },
+  {
+   "code": "[[72,12,6]]",
+   "noise": "SI1000",
+   "p": 0.003,
+   "rounds_before": 1,
+   "rounds_after": 1,
+   "gates": 5,
+   "rounds_between": 1,
+   "interblock_gate_error_factor": 1.0,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     673,
+     8000
+    ],
+    "Bravyi-III": [
+     829,
+     8000
+    ]
+   }
+  },
+  {
+   "code": "[[72,12,6]]",
+   "noise": "SI1000",
+   "p": 0.003,
+   "rounds_before": 1,
+   "rounds_after": 1,
+   "gates": 5,
+   "rounds_between": 2,
+   "interblock_gate_error_factor": 1.0,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     934,
+     8000
+    ],
+    "Bravyi-III": [
+     1243,
+     8000
+    ]
+   }
+  },
+  {
+   "code": "[[72,12,6]]",
+   "noise": "SI1000",
+   "p": 0.003,
+   "rounds_before": 1,
+   "rounds_after": 1,
+   "gates": 5,
+   "rounds_between": 3,
+   "interblock_gate_error_factor": 1.0,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     1207,
+     8000
+    ],
+    "Bravyi-III": [
+     1669,
+     8000
+    ]
+   }
+  },
+  {
+   "code": "[[72,12,6]]",
+   "noise": "SI1000",
+   "p": 0.003,
+   "rounds_before": 3,
+   "rounds_after": 3,
+   "gates": 1,
+   "rounds_between": null,
+   "interblock_gate_error_factor": 1.0,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     386,
+     8000
+    ],
+    "Bravyi-III": [
+     500,
+     8000
+    ],
+    "Bravyi-II": [
+     1343,
+     8000
+    ],
+    "Bravyi-I": [
+     2073,
+     8000
+    ],
+    "Proxima-7": [
+     504,
+     8000
+    ],
+    "CGP-a-III": [
+     556,
+     8000
+    ]
+   }
+  },
+  {
+   "code": "[[72,12,6]]",
+   "noise": "SI1000",
+   "p": 0.003,
+   "rounds_before": 3,
+   "rounds_after": 3,
+   "gates": 1,
+   "rounds_between": 1,
+   "interblock_gate_error_factor": 10.0,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     807,
+     8000
+    ],
+    "Bravyi-III": [
+     983,
+     8000
+    ]
+   }
+  },
+  {
+   "code": "[[72,12,6]]",
+   "noise": "SI1000",
+   "p": 0.003,
+   "rounds_before": 3,
+   "rounds_after": 3,
+   "gates": 1,
+   "rounds_between": 1,
+   "interblock_gate_error_factor": 20.0,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     1584,
+     8000
+    ],
+    "Bravyi-III": [
+     1852,
+     8000
+    ]
+   }
+  },
+  {
+   "code": "[[72,12,6]]",
+   "noise": "SI1000",
+   "p": 0.003,
+   "rounds_before": 3,
+   "rounds_after": 3,
+   "gates": 1,
+   "rounds_between": 1,
+   "interblock_gate_error_factor": 5.0,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     534,
+     8000
+    ],
+    "Bravyi-III": [
+     662,
+     8000
+    ]
+   }
+  }
+ ],
+ "platforms": [
+  {
+   "code": "[[144,12,12]]",
+   "platform": "neutral atoms",
+   "scale": 1.25,
+   "rounds": 6,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     129,
+     122,
+     8000
+    ],
+    "Bravyi-III": [
+     174,
+     184,
+     8000
+    ],
+    "Bravyi-I": [
+     194,
+     186,
+     8000
+    ],
+    "Proxima-8": [
+     161,
+     140,
+     8000
+    ]
+   },
+   "profile": {
+    "G8": {
+     "cycle_time": 2634.3892081235585,
+     "move_time": 2024.2892081235584,
+     "longest_move": 115.41230437002807,
+     "h_gates": 864
+    },
+    "Bravyi-III": {
+     "cycle_time": 2523.6857169850077,
+     "move_time": 1916.5857169850074,
+     "longest_move": 86.53323061113575,
+     "h_gates": 576
+    },
+    "Bravyi-I": {
+     "cycle_time": 3024.0857169850074,
+     "move_time": 1916.5857169850074,
+     "longest_move": 86.53323061113575,
+     "h_gates": 576
+    },
+    "Proxima-8": {
+     "cycle_time": 2601.578491910214,
+     "move_time": 1991.1784919102136,
+     "longest_move": 115.41230437002807,
+     "h_gates": 864
+    }
+   }
+  },
+  {
+   "code": "[[144,12,12]]",
+   "platform": "neutral atoms",
+   "scale": 1.0,
+   "rounds": 6,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     40,
+     57,
+     20000
+    ],
+    "Bravyi-III": [
+     87,
+     87,
+     20000
+    ],
+    "Bravyi-I": [
+     97,
+     101,
+     20000
+    ],
+    "Proxima-8": [
+     66,
+     66,
+     20000
+    ]
+   },
+   "profile": {
+    "G8": {
+     "cycle_time": 2634.3892081235585,
+     "move_time": 2024.2892081235584,
+     "longest_move": 115.41230437002807,
+     "h_gates": 864
+    },
+    "Bravyi-III": {
+     "cycle_time": 2523.6857169850077,
+     "move_time": 1916.5857169850074,
+     "longest_move": 86.53323061113575,
+     "h_gates": 576
+    },
+    "Bravyi-I": {
+     "cycle_time": 3024.0857169850074,
+     "move_time": 1916.5857169850074,
+     "longest_move": 86.53323061113575,
+     "h_gates": 576
+    },
+    "Proxima-8": {
+     "cycle_time": 2601.578491910214,
+     "move_time": 1991.1784919102136,
+     "longest_move": 115.41230437002807,
+     "h_gates": 864
+    }
+   }
+  },
+  {
+   "code": "[[144,12,12]]",
+   "platform": "trapped ions",
+   "scale": 2.0,
+   "rounds": 6,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     31,
+     40,
+     60000
+    ],
+    "Bravyi-III": [
+     60,
+     48,
+     60000
+    ],
+    "Bravyi-I": [
+     29,
+     21,
+     20000
+    ],
+    "Proxima-8": [
+     65,
+     22,
+     60000
+    ]
+   },
+   "profile": {
+    "G8": {
+     "cycle_time": 31221.258683200642,
+     "move_time": 28691.258683200642,
+     "longest_move": 19.235384061671343,
+     "h_gates": 864
+    },
+    "Bravyi-III": {
+     "cycle_time": 28647.364941834745,
+     "move_time": 26147.364941834745,
+     "longest_move": 14.422205101855956,
+     "h_gates": 576
+    },
+    "Bravyi-I": {
+     "cycle_time": 28607.364941834745,
+     "move_time": 26147.364941834745,
+     "longest_move": 14.422205101855956,
+     "h_gates": 576
+    },
+    "Proxima-8": {
+     "cycle_time": 29558.184522839118,
+     "move_time": 26728.184522839118,
+     "longest_move": 19.235384061671343,
+     "h_gates": 864
+    }
+   }
+  },
+  {
+   "code": "[[144,12,12]]",
+   "platform": "trapped ions",
+   "scale": 3.0,
+   "rounds": 6,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     158,
+     160,
+     8000
+    ],
+    "Bravyi-III": [
+     169,
+     175,
+     8000
+    ],
+    "Bravyi-I": [
+     151,
+     180,
+     8000
+    ],
+    "Proxima-8": [
+     283,
+     95,
+     8000
+    ]
+   },
+   "profile": {
+    "G8": {
+     "cycle_time": 31221.258683200642,
+     "move_time": 28691.258683200642,
+     "longest_move": 19.235384061671343,
+     "h_gates": 864
+    },
+    "Bravyi-III": {
+     "cycle_time": 28647.364941834745,
+     "move_time": 26147.364941834745,
+     "longest_move": 14.422205101855956,
+     "h_gates": 576
+    },
+    "Bravyi-I": {
+     "cycle_time": 28607.364941834745,
+     "move_time": 26147.364941834745,
+     "longest_move": 14.422205101855956,
+     "h_gates": 576
+    },
+    "Proxima-8": {
+     "cycle_time": 29558.184522839118,
+     "move_time": 26728.184522839118,
+     "longest_move": 19.235384061671343,
+     "h_gates": 864
+    }
+   }
+  },
+  {
+   "code": "[[144,12,12]]",
+   "platform": "superconducting, native gates",
+   "scale": 0.003,
+   "rounds": 6,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     153,
+     127,
+     60000
+    ],
+    "Bravyi-III": [
+     226,
+     203,
+     60000
+    ],
+    "Bravyi-I": [
+     774,
+     579,
+     20000
+    ],
+    "Proxima-8": [
+     188,
+     160,
+     60000
+    ],
+    "Bravyi-II": [
+     378,
+     225,
+     20000
+    ]
+   },
+   "profile": {
+    "G8": {
+     "cycle_time": 0.0,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 864
+    },
+    "Bravyi-III": {
+     "cycle_time": 0.0,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 576
+    },
+    "Bravyi-I": {
+     "cycle_time": 0.0,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 576
+    },
+    "Proxima-8": {
+     "cycle_time": 0.0,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 864
+    },
+    "Bravyi-II": {
+     "cycle_time": 0.0,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 576
+    }
+   }
+  },
+  {
+   "code": "[[144,12,12]]",
+   "platform": "superconducting, native gates",
+   "scale": 0.004,
+   "rounds": 6,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     180,
+     207,
+     8000
+    ],
+    "Bravyi-III": [
+     209,
+     225,
+     8000
+    ],
+    "Bravyi-I": [
+     1520,
+     1273,
+     8000
+    ],
+    "Proxima-8": [
+     256,
+     271,
+     8000
+    ],
+    "Bravyi-II": [
+     880,
+     622,
+     8000
+    ]
+   },
+   "profile": {
+    "G8": {
+     "cycle_time": 0.0,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 864
+    },
+    "Bravyi-III": {
+     "cycle_time": 0.0,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 576
+    },
+    "Bravyi-I": {
+     "cycle_time": 0.0,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 576
+    },
+    "Proxima-8": {
+     "cycle_time": 0.0,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 864
+    },
+    "Bravyi-II": {
+     "cycle_time": 0.0,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 576
+    }
+   }
+  },
+  {
+   "code": "[[144,12,12]]",
+   "platform": "superconducting, durations",
+   "scale": 1.5,
+   "rounds": 6,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     55,
+     52,
+     20000
+    ],
+    "Bravyi-III": [
+     75,
+     93,
+     20000
+    ],
+    "Bravyi-I": [
+     280,
+     290,
+     20000
+    ],
+    "Proxima-8": [
+     87,
+     84,
+     20000
+    ]
+   },
+   "profile": {
+    "G8": {
+     "cycle_time": 2.2300000000000004,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 864
+    },
+    "Bravyi-III": {
+     "cycle_time": 2.14,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 576
+    },
+    "Bravyi-I": {
+     "cycle_time": 3.2300000000000004,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 576
+    },
+    "Proxima-8": {
+     "cycle_time": 2.3000000000000007,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 864
+    }
+   }
+  },
+  {
+   "code": "[[144,12,12]]",
+   "platform": "superconducting, durations",
+   "scale": 2.0,
+   "rounds": 6,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     263,
+     260,
+     8000
+    ],
+    "Bravyi-III": [
+     285,
+     306,
+     8000
+    ],
+    "Bravyi-I": [
+     771,
+     767,
+     8000
+    ],
+    "Proxima-8": [
+     305,
+     330,
+     8000
+    ]
+   },
+   "profile": {
+    "G8": {
+     "cycle_time": 2.2300000000000004,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 864
+    },
+    "Bravyi-III": {
+     "cycle_time": 2.14,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 576
+    },
+    "Bravyi-I": {
+     "cycle_time": 3.2300000000000004,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 576
+    },
+    "Proxima-8": {
+     "cycle_time": 2.3000000000000007,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 864
+    }
+   }
+  },
+  {
+   "code": "[[90,8,10]]",
+   "platform": "neutral atoms",
+   "scale": 1.0,
+   "rounds": 6,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     139,
+     138,
+     20000
+    ],
+    "Bravyi-III": [
+     206,
+     225,
+     20000
+    ],
+    "Proxima-8": [
+     143,
+     122,
+     20000
+    ],
+    "Bravyi-I": [
+     232,
+     234,
+     20000
+    ]
+   },
+   "profile": {
+    "G8": {
+     "cycle_time": 3111.816596922387,
+     "move_time": 2501.7165969223865,
+     "longest_move": 168.0,
+     "h_gates": 540
+    },
+    "Bravyi-III": {
+     "cycle_time": 2928.030813104635,
+     "move_time": 2320.9308131046346,
+     "longest_move": 168.0,
+     "h_gates": 360
+    },
+    "Proxima-8": {
+     "cycle_time": 3019.037683909548,
+     "move_time": 2408.6376839095474,
+     "longest_move": 152.97058540778355,
+     "h_gates": 540
+    },
+    "Bravyi-I": {
+     "cycle_time": 3428.4308131046346,
+     "move_time": 2320.9308131046346,
+     "longest_move": 168.0,
+     "h_gates": 360
+    }
+   }
+  },
+  {
+   "code": "[[90,8,10]]",
+   "platform": "trapped ions",
+   "scale": 2.0,
+   "rounds": 6,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     64,
+     103,
+     20000
+    ],
+    "Bravyi-III": [
+     92,
+     113,
+     20000
+    ],
+    "Proxima-8": [
+     107,
+     54,
+     20000
+    ],
+    "Bravyi-I": [
+     99,
+     90,
+     20000
+    ]
+   },
+   "profile": {
+    "G8": {
+     "cycle_time": 43820.305398758435,
+     "move_time": 41290.305398758435,
+     "longest_move": 28.0,
+     "h_gates": 540
+    },
+    "Bravyi-III": {
+     "cycle_time": 39422.7625384963,
+     "move_time": 36922.7625384963,
+     "longest_move": 28.0,
+     "h_gates": 360
+    },
+    "Proxima-8": {
+     "cycle_time": 39219.807268492914,
+     "move_time": 36389.807268492914,
+     "longest_move": 25.495097567963924,
+     "h_gates": 540
+    },
+    "Bravyi-I": {
+     "cycle_time": 39382.7625384963,
+     "move_time": 36922.7625384963,
+     "longest_move": 28.0,
+     "h_gates": 360
+    }
+   }
+  },
+  {
+   "code": "[[90,8,10]]",
+   "platform": "superconducting, native gates",
+   "scale": 0.003,
+   "rounds": 6,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     116,
+     111,
+     20000
+    ],
+    "Bravyi-III": [
+     147,
+     152,
+     20000
+    ],
+    "Proxima-8": [
+     131,
+     138,
+     20000
+    ],
+    "Bravyi-I": [
+     943,
+     747,
+     20000
+    ]
+   },
+   "profile": {
+    "G8": {
+     "cycle_time": 0.0,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 540
+    },
+    "Bravyi-III": {
+     "cycle_time": 0.0,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 360
+    },
+    "Proxima-8": {
+     "cycle_time": 0.0,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 540
+    },
+    "Bravyi-I": {
+     "cycle_time": 0.0,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 360
+    }
+   }
+  },
+  {
+   "code": "[[90,8,10]]",
+   "platform": "superconducting, durations",
+   "scale": 1.5,
+   "rounds": 6,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     127,
+     124,
+     20000
+    ],
+    "Bravyi-III": [
+     180,
+     184,
+     20000
+    ],
+    "Proxima-8": [
+     147,
+     160,
+     20000
+    ],
+    "Bravyi-I": [
+     406,
+     403,
+     20000
+    ]
+   },
+   "profile": {
+    "G8": {
+     "cycle_time": 2.2300000000000004,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 540
+    },
+    "Bravyi-III": {
+     "cycle_time": 2.14,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 360
+    },
+    "Proxima-8": {
+     "cycle_time": 2.3000000000000007,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 540
+    },
+    "Bravyi-I": {
+     "cycle_time": 3.2300000000000004,
+     "move_time": 0.0,
+     "longest_move": 0.0,
+     "h_gates": 360
+    }
+   }
+  }
+ ],
+ "leakage": [
+  {
+   "code": "[[144,12,12]]",
+   "noise": "SI1000",
+   "p": 0.003,
+   "leak": 0.0003,
+   "seep": 0.025,
+   "rounds": 6,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     198,
+     223,
+     8000
+    ],
+    "Bravyi-III": [
+     324,
+     320,
+     8000
+    ],
+    "Bravyi-II": [
+     709,
+     614,
+     8000
+    ],
+    "CGP-a-III": [
+     318,
+     367,
+     8000
+    ],
+    "Proxima-7": [
+     354,
+     338,
+     8000
+    ]
+   }
+  },
+  {
+   "code": "[[144,12,12]]",
+   "noise": "SI1000",
+   "p": 0.003,
+   "leak": 0.0003,
+   "seep": 0.125,
+   "rounds": 6,
+   "decoder": "BP-OSD",
+   "counts": {
+    "G8": [
+     55,
+     71,
+     8000
+    ],
+    "Bravyi-III": [
+     109,
+     111,
+     8000
+    ],
+    "Bravyi-II": [
+     410,
+     303,
+     8000
+    ],
+    "CGP-a-III": [
+     108,
+     125,
+     8000
+    ],
+    "Proxima-7": [
+     114,
+     113,
+     8000
+    ]
+   }
+  }
+ ]
+}

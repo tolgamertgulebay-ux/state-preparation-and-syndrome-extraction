@@ -1,0 +1,84 @@
+{
+ "N": 3,
+ "flag_steps": 4,
+ "complex": {
+  "V": 17,
+  "E": 52,
+  "F": 36,
+  "chi": 1,
+  "H1_F2": 0,
+  "H2_F2": 0,
+  "min_faces_per_edge": 2,
+  "free_edges": 0
+ },
+ "flag": {
+  "three_cycles": 36,
+  "faces": 36,
+  "flag": true
+ },
+ "n": 52,
+ "V": 17,
+ "F": 36,
+ "S": {
+  "k": 16,
+  "a": 52,
+  "d": 52,
+  "def": 0,
+  "faces": 36,
+  "d_minus_r": 36,
+  "B_S": 72,
+  "obstruction": true
+ },
+ "Sperp": {
+  "m": 36,
+  "a": 52,
+  "d": 52,
+  "base": 32,
+  "H_orthogonal_to_S": true,
+  "rank_H": 36,
+  "same_row_space_as_cycle_matrix": true,
+  "def_without_helpers": 16,
+  "helpers": 40,
+  "helpers_disjoint_from_D": true,
+  "def_with_helpers": 0,
+  "B_Sperp_upper": 72
+ },
+ "formula_max_upper": 72,
+ "counterexample": true,
+ "square_search": {
+  "four_cycles": 111,
+  "tried": 1,
+  "found": true
+ },
+ "circuit": {
+  "cnots": 73,
+  "tree_is_basis": true,
+  "gf2_values_ok": true,
+  "stim_ok": true,
+  "square": [
+   [
+    "('a', 0)",
+    "('a', 2)"
+   ],
+   [
+    "('a', 0)",
+    "('s', 0)"
+   ],
+   [
+    "('a', 1)",
+    "('a', 2)"
+   ],
+   [
+    "('a', 1)",
+    "('s', 0)"
+   ]
+  ],
+  "unused_face": [
+   "('a', 0)",
+   "('a', 2)",
+   "('s', 2)"
+  ]
+ },
+ "opt_exact": 73,
+ "seconds": 0.2
+}

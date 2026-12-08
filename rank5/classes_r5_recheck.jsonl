@@ -1,0 +1,1 @@
+{"status": "certified", "circuit": {"h": [0, 1, 2, 3, 4], "cx": [[2, 5], [3, 5], [0, 5], [1, 5], [4, 5]]}, "W": [12, 13, 15], "how": "program", "witness_index": 0, "tried": 1, "S_bound": 5, "r": 5, "mask": 98992, "d": 6, "rows": [1, 1, 1, 1, 1], "m": 1, "S_t": 3, "orbit": 13888, "seconds": 1.6}

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use these programs or data, please cite the paper."
+title: "State Preparation and Syndrome Extraction for Quantum Error Correction: Exact CNOT Counts for CSS States, Measurements on Superconducting Processors, and Schedules for Bivariate Bicycle Codes"
+type: software
+authors:
+  - family-names: "Gülebay"
+    given-names: "Tolga Mert"
+    affiliation: "Independent researcher"
+    orcid: "https://orcid.org/0009-0009-9313-270X"
+version: "1.0"
+date-released: "2026-12-07"
+doi: "10.5281/zenodo.24938991"
+license: CC-BY-4.0
+url: "https://doi.org/10.5281/zenodo.24938991"
+repository-code: "https://github.com/tolgamertgulebay-ux/state-preparation-and-syndrome-extraction"
+keywords:
+  - quantum error correction
+  - CSS codes
+  - stabilizer states
+  - state preparation
+  - CNOT count
+  - lower bounds
+  - Golay code
+  - bivariate bicycle codes
+  - syndrome extraction

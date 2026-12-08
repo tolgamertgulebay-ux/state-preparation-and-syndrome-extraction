@@ -1,0 +1,6 @@
+k 0 states 1 seeds 1 maxdist 0 exact 1 opt_above_bound 0 opt_below_bound 0 unreached 0 explained_by_3_helpers 0 unexplained 0 hist(opt-bound+4) 0:1
+k 1 states 2047 seeds 11 maxdist 10 exact 2047 opt_above_bound 0 opt_below_bound 0 unreached 0 explained_by_3_helpers 0 unexplained 0 hist(opt-bound+4) 0:2047
+k 2 states 698027 seeds 55 maxdist 10 exact 698027 opt_above_bound 0 opt_below_bound 0 unreached 0 explained_by_3_helpers 0 unexplained 0 hist(opt-bound+4) 0:698027
+k 3 states 50955971 seeds 165 maxdist 12 exact 50955971 opt_above_bound 0 opt_below_bound 0 unreached 0 explained_by_3_helpers 0 unexplained 0 hist(opt-bound+4) 0:50955971
+k 4 states 866251507 seeds 330 maxdist 14 exact 866251507 opt_above_bound 0 opt_below_bound 0 unreached 0 explained_by_3_helpers 0 unexplained 0 hist(opt-bound+4) 0:866251507
+k 5 states 3548836819 seeds 462 maxdist 15 exact 3539813035 opt_above_bound 9023784 opt_below_bound 0 unreached 0 explained_by_3_helpers 9023784 unexplained 0 hist(opt-bound+4) 0:3539813035 1:9023784

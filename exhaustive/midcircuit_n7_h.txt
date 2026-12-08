@@ -1,0 +1,13 @@
+general model: 9845550 states
+H-first model: 29212 CSS states, max CNOT 8
+n=7 S=0: general states 9845550, CSS states 29212, CSS states with fewer CNOTs in the general model: 0
+  H-first 0 -> general 0 : 128
+  H-first 1 -> general 1 : 672
+  H-first 2 -> general 2 : 1960
+  H-first 3 -> general 3 : 4130
+  H-first 4 -> general 4 : 6818
+  H-first 5 -> general 5 : 8260
+  H-first 6 -> general 6 : 5924
+  H-first 7 -> general 7 : 1260
+  H-first 8 -> general 8 : 60
+Steane |0_L>: H-first 8 CNOT, general 8 CNOT

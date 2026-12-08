@@ -1,0 +1,13 @@
+{
+ "r": 6,
+ "T": 1,
+ "classes": 2543476,
+ "totals": {
+  "sets": 2543476,
+  "with_one_point_witness": 2464197,
+  "witness_points": 49336262,
+  "stuck": 0
+ },
+ "hits": [],
+ "seconds": 469.1
+}

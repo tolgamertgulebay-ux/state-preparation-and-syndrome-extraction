@@ -1,0 +1,3 @@
+k 1 states 127 seeds 7 maxdist 6 exact 127 opt_above_bound 0 opt_below_bound 0 unreached 0 explained_by_3_helpers 0 unexplained 0 hist(opt-bound+4) 0:127
+k 2 states 2667 seeds 21 maxdist 6 exact 2667 opt_above_bound 0 opt_below_bound 0 unreached 0 explained_by_3_helpers 0 unexplained 0 hist(opt-bound+4) 0:2667
+k 3 states 11811 seeds 35 maxdist 8 exact 11811 opt_above_bound 0 opt_below_bound 0 unreached 0 explained_by_3_helpers 0 unexplained 0 hist(opt-bound+4) 0:11811

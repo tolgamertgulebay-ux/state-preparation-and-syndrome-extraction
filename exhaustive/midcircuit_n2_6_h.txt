@@ -1,0 +1,36 @@
+general model: 6 states
+H-first model: 5 CSS states, max CNOT 1
+n=2 S=0: general states 6, CSS states 5, CSS states with fewer CNOTs in the general model: 0
+  H-first 0 -> general 0 : 4
+  H-first 1 -> general 1 : 1
+general model: 30 states
+H-first model: 16 CSS states, max CNOT 2
+n=3 S=0: general states 30, CSS states 16, CSS states with fewer CNOTs in the general model: 0
+  H-first 0 -> general 0 : 8
+  H-first 1 -> general 1 : 6
+  H-first 2 -> general 2 : 2
+general model: 270 states
+H-first model: 67 CSS states, max CNOT 3
+n=4 S=0: general states 270, CSS states 67, CSS states with fewer CNOTs in the general model: 0
+  H-first 0 -> general 0 : 16
+  H-first 1 -> general 1 : 24
+  H-first 2 -> general 2 : 19
+  H-first 3 -> general 3 : 8
+general model: 4590 states
+H-first model: 374 CSS states, max CNOT 4
+n=5 S=0: general states 4590, CSS states 374, CSS states with fewer CNOTs in the general model: 0
+  H-first 0 -> general 0 : 32
+  H-first 1 -> general 1 : 80
+  H-first 2 -> general 2 : 110
+  H-first 3 -> general 3 : 100
+  H-first 4 -> general 4 : 52
+general model: 151470 states
+H-first model: 2825 CSS states, max CNOT 6
+n=6 S=0: general states 151470, CSS states 2825, CSS states with fewer CNOTs in the general model: 0
+  H-first 0 -> general 0 : 64
+  H-first 1 -> general 1 : 240
+  H-first 2 -> general 2 : 500
+  H-first 3 -> general 3 : 735
+  H-first 4 -> general 4 : 784
+  H-first 5 -> general 5 : 472
+  H-first 6 -> general 6 : 30

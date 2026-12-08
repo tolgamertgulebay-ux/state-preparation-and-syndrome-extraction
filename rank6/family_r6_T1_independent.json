@@ -1,0 +1,40 @@
+{
+ "r": 6,
+ "T": 1,
+ "classes": 2543476,
+ "totals": {
+  "sets": 2543476,
+  "rank_errors": 0,
+  "with_one_point_witness": 2464197,
+  "witness_points": 49336262,
+  "stuck": 0
+ },
+ "by_t": {
+  "1": 2464197,
+  "2": 74738,
+  "3": 4268,
+  "4": 272,
+  "5": 1
+ },
+ "failed_blocks": 0,
+ "seconds": 2001.4,
+ "comparison": {
+  "classes_compared": 2543476,
+  "same_def_and_t": 2543476,
+  "different": 0,
+  "missing": 0,
+  "stuck_totals_classify6": {
+   "sets": 2543476,
+   "with_one_point_witness": 2464197,
+   "witness_points": 49336262,
+   "stuck": 0
+  },
+  "stuck_totals_independent": {
+   "sets": 2543476,
+   "with_one_point_witness": 2464197,
+   "witness_points": 49336262,
+   "stuck": 0
+  },
+  "stuck_totals_same": true
+ }
+}

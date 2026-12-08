@@ -1,0 +1,127 @@
+Noise models and platform models of Sections 13 to 16
+=====================================================
+
+All simulations are stabilizer simulations with Stim. Every parameter below is a representative magnitude; none is
+calibration data of a device. "Depolarising noise of strength q" on one qubit is one of the three Pauli errors with
+total probability q, on two qubits one of the fifteen two-qubit Pauli errors with total probability q.
+
+
+1. Memory experiment
+--------------------
+
+  A round is one period of the schedule. An experiment with R rounds has R noisy rounds between one noiseless round at
+  the beginning and one at the end; the data qubits are prepared and measured in the Z basis or in the X basis without
+  error. "Failures in the X basis" and "failures in the Z basis" are the shots in which the decoder gets one of the k
+  logical operators of that basis wrong. The data files give the two numbers and the number of shots per basis; the
+  tables of the paper add the two numbers.
+
+
+2. Noise models on the CNOT level  (results.json, key "noise")
+--------------------------------------------------------------
+
+  The models are sets of six probabilities:
+      p2      two-qubit depolarising noise after every CNOT gate
+      pm      flip of a measurement outcome
+      pr      flip of a qubit after its reset
+      pi      one-qubit depolarising noise on a qubit without an operation in a step of gates
+      pi_mr   one-qubit depolarising noise on every qubit that is not itself measured or reset in a step that
+              contains a measurement or a reset (idle or inside a CNOT gate)
+      px      crosstalk (see below)
+
+      model               p2    pm    pr    pi      pi_mr   px
+      uniform             p     p     p     p       p       0
+      SI1000              p     5p    2p    p/10    2p      0
+      SI1000+crosstalk    p     5p    2p    p/10    2p      p/10
+
+  A measure-and-reset operation (MR) carries the measurement flip and the reset flip.
+  Crosstalk: after every CNOT gate, two-qubit depolarising noise of strength px between each of the two qubits of the
+  gate and every other qubit that is coupled to it in the Tanner graph of the code (for the codes used here five
+  other qubits each, so ten pairs per gate).
+
+  Separate measurement and reset ("Bravyi-split", "G8-split" in results.json): the same orders of gates, with the
+  measurement and the reset of a check qubit in two consecutive steps instead of one MR operation.
+
+
+3. Leakage  (extra.json, key "leakage")
+---------------------------------------
+
+  Base model SI1000 with p = 0.003, and in addition
+      leak    after every noisy two-qubit gate each of its two qubits leaves the computational subspace with this
+              probability (0.0003);
+      seep    per time step a leaked qubit returns by itself, in a random computational state (0.025 or 0.125).
+  While a qubit is leaked, a two-qubit gate with it does not act and fully depolarises the other qubit; its
+  measurement gives a random outcome; a reset brings it back, so a check qubit stays leaked for at most one round and
+  a data qubit until it seeps. The decoder is not told about leakage: it uses the detector error model of the circuit
+  without leakage. Leakage does not move from one qubit to another.
+
+
+4. Transversal CNOT gate  (extra.json, key "logical_cnot")
+----------------------------------------------------------
+
+  Two blocks of one code. Block 0 is prepared with all logical qubits in the plus state and block 1 with all in the
+  zero state, "rounds_before" noisy rounds of syndrome extraction run on both blocks, then the gates
+  CNOT(data qubit q of block 0 -> data qubit q of block 1) are applied to all q at once, then "rounds_after" noisy
+  rounds follow and all data qubits are measured. The k logical Bell pairs are read in the X basis (correlators X X)
+  and in the Z basis (Z Z); a shot fails when the decoder gets at least one correlator wrong. The gates between the
+  blocks have the two-qubit error of the model times "interblock_gate_error_factor". The counts are
+  [failures, shots], with the two bases added.
+
+
+5. Platform models  (extra.json, key "platforms")
+-------------------------------------------------
+
+  In these models every CNOT gate is compiled to H CZ H, and Hadamard gates that meet on a qubit cancel, so the
+  circuits contain CZ, H, resets and measurements in the computational basis only. "h_gates" in the profiles is the
+  number of Hadamard gates per round after this cancellation. Every operation has its own error and, except in the
+  first model, its own duration; a step lasts as long as its slowest operation.
+
+  5.1 "superconducting, native gates"; the key "scale" is the error rate p
+      CZ p, H p/10, measurement 5p, reset 2p; idling p/10 per step of gates and 2p for every qubit that waits during
+      a step with a measurement or a reset. No durations.
+
+  5.2 "superconducting, durations" (times in microseconds)
+      operation        duration   error
+      CZ               0.07       2e-3
+      H                0.03       2.5e-4
+      measurement      1.2        1e-2
+      reset            0.3        5e-3
+      T1 = 250, T2 = 200. A qubit that waits for a time t suffers the Pauli-twirled amplitude and phase damping
+      channel of that time: p_X = p_Y = (1 - exp(-t/T1))/4, p_Z = (1 - exp(-t/T2))/2 - p_X.
+      The round durations of Section 16.1 are the "cycle_time" values of this model.
+
+  5.3 "neutral atoms" (times in microseconds, lengths in micrometres)
+      operation        duration   error
+      CZ               0.3        5e-3
+      H                1          5e-4
+      measurement      500        2e-3
+      reset            100        2e-3
+      T1 = 4e6, T2 = 1.5e6, idling as in 5.2.
+      Transport: before every step of gates the check atoms are carried to their data atoms, and back to their home
+      sites before they are measured. The moves of a step run in parallel and the step waits for the longest one; a
+      move over the distance d takes 20 + 2 sqrt(d / 0.0055), and every carried atom suffers depolarising noise of
+      strength 1e-4 per move. Layout: the l x m torus of unit cells is folded in both directions (cell i of a ring of
+      n cells sits at position 2i, or at 2(n - i) - 1 when 2i >= n), with 12 micrometres per unit cell; a cell holds
+      four sites, the left data qubit at (0, 0), the right data qubit at (1/2, 1/2), the X check at (1/2, 0) and the
+      Z check at (0, 1/2). The four sublattices are shifted against each other so that two of the six data qubits of
+      every check lie in its own cell; of the nine such choices the one with the smallest mean distance between a
+      check and its data qubits is taken. The model ignores the ordering constraints of the tweezers.
+
+  5.4 "trapped ions" (times in microseconds, lengths in trap zones)
+      operation        duration   error
+      two-qubit gate   300        1.5e-3
+      H                10         5e-5
+      measurement      300        1.5e-3
+      reset            50         1.5e-3
+      T2 = 3e6, no amplitude damping. Transport as in 5.3 with two zones per unit cell; a move over d zones takes
+      1000 + 200 d (split, merge and cooling, then 200 per zone), with depolarising noise of strength 1e-4 per
+      carried ion and move. The model ignores the ordering constraints of the trap electrodes.
+
+  The key "scale" of the models 5.2 to 5.4 multiplies every operation error and divides the coherence times.
+  The profile of a schedule gives "cycle_time" (duration of a round), "move_time" (the part spent on transport),
+  "longest_move" (the longest single move of a round) and "h_gates".
+
+
+6. Decoders
+-----------
+
+  The decoders and their settings are those of Section 13.4. All schedules of one comparison see the same seeds.
